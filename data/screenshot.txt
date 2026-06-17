@@ -1,0 +1,18 @@
+
+ Nom: Boeing747
+ Vx: 200
+ Vy: 0
+ Altitude: 1000
+ d_piste: 4718.88
+ current_ax: 0
+ current_ay: 0
+ Time: 0:0:1:405
+
+ Nom: Boeing747
+ Vx: 161.205
+ Vy: 34.8831
+ Altitude: 1155.07
+ d_piste: 2650.46
+ current_ax: -5.2
+ current_ay: 2
+ Time: 0:0:12:472
